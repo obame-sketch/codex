@@ -1,0 +1,29 @@
+# Secrets and environment-specific configuration
+**/.env
+**/.env.*
+!**/.env.example
+
+# PHP / Laravel
+backend/vendor/
+backend/.phpunit.cache/
+backend/.phpunit.result.cache
+backend/bootstrap/cache/*.php
+backend/storage/logs/*.log
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/testing/*
+backend/storage/framework/views/*
+backend/public/hot
+backend/public/storage
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.local
+
+# Operating system and logs
+*.log
+Thumbs.db
+.DS_Store
